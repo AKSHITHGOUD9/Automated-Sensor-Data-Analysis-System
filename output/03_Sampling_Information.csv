@@ -1,0 +1,6 @@
+Sensor,Mean Interval (seconds),Median Interval (seconds),Std Interval (seconds)
+Gas_Sensor,10.114329,10.029745,3.27725
+Pressure,10.113144,10.029932,3.277797
+Acceleration_Y,10.114329,10.029333,3.27285
+Acceleration_X,10.114329,10.029492,3.277458
+Temperature,10.113144,10.029932,3.277816

@@ -1,0 +1,29 @@
+{
+  "sensor_mapping": {
+    "DNOC V3 0002-accelX.csv": "Acceleration_X",
+    "DNOC V3 0002-accelY.csv": "Acceleration_Y",
+    "DNOC V3 0002-gas.csv": "Gas_Sensor",
+    "DNOC V3 0002-pressure.csv": "Pressure",
+    "DNOC V3 0002-temperature.csv": "Temperature"
+  },
+  "analysis_settings": {
+    "anomaly_method": "iqr",
+    "anomaly_threshold": 3.0,
+    "gap_threshold_seconds": 30,
+    "quality_score_weights": {
+      "missing_values": 10,
+      "duplicate_timestamps": 10,
+      "data_gaps": 5
+    }
+  },
+  "visualization_settings": {
+    "figure_size": [14, 8],
+    "dpi": 150,
+    "style": "whitegrid"
+  },
+  "output_settings": {
+    "output_dir": "output",
+    "generate_json": true,
+    "generate_plots": true
+  }
+}

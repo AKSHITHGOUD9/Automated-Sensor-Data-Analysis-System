@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "steps": {
+    "formatting": "success",
+    "analysis": "success",
+    "report_conversion": "success"
+  },
+  "output_paths": {
+    "formatted_data": "output/formatted",
+    "analysis": "output",
+    "reports": "output"
+  },
+  "summary": {
+    "formatted_files": 5,
+    "output_directory": "output",
+    "all_steps_completed": true
+  }
+}

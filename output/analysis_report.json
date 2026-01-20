@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "site_id": "Unknown",
+    "box_id": "Unknown",
+    "analysis_date": "2026-01-19T22:52:19.406857",
+    "total_sensors": 5
+  },
+  "data_quality": {
+    "Gas_Sensor": {
+      "sensor": "Gas_Sensor",
+      "total_records": 8542,
+      "missing_values": 0,
+      "duplicate_timestamps": 0,
+      "time_span": {
+        "start": "2026-01-18T00:00:04.306242262+00:00",
+        "end": "2026-01-18T23:59:50.791262635+00:00",
+        "duration_hours": 23.996245838888886
+      },
+      "sampling_stats": {
+        "mean_interval_seconds": 10.114329,
+        "median_interval_seconds": 10.029745,
+        "std_interval_seconds": 3.27725
+      },
+      "value_stats": {
+        "mean": 0.15804795545267014,
+        "std": 0.002586725773203865,
+        "min": 0.1510277390480041,
+        "max": 0.2320239394903183,
+        "median": 0.1582679152488708
+      },
+      "data_gaps": [
+        {
+          "start": "2026-01-18T06:19:27.426561622+00:00",
+          "end": "2026-01-18T06:20:55.465686908+00:00",
+          "duration_seconds": 88.039125
+        },
+        {
+          "start": "2026-01-18T15:13:05.956874436+00:00",
+          "end": "2026-01-18T15:15:54.744220044+00:00",
+          "duration_seconds": 168.787345
+        },
+        {
+          "start": "2026-01-18T18:03:59.571913337+00:00",
+          "end": "2026-01-18T18:08:10.101923711+00:00",
+          "duration_seconds": 250.53001
+        }
+      ],
+      "quality_score": 85.0
+    },
+    "Pressure": {
+      "sensor": "Pressure",
+      "total_records": 8543,
+      "missing_values": 0,
+      "duplicate_timestamps": 0,
+      "time_span": {
+        "start": "2026-01-18T00:00:04.306242262+00:00",
+        "end": "2026-01-18T23:59:50.789859552+00:00",
+        "duration_hours": 23.99624544916667
+      },
+      "sampling_stats": {
+        "mean_interval_seconds": 10.113144,
+        "median_interval_seconds": 10.029932,
+        "std_interval_seconds": 3.277797
+      },
+      "value_stats": {
+        "mean": 14.399870946063212,
+        "std": 0.022833665281009843,
+        "min": 14.354941368103027,
+        "max": 14.42485237121582,
+        "median": 14.411843299865724
+      },
+      "data_gaps": [
+        {
+          "start": "2026-01-18T06:19:27.424976791+00:00",
+          "end": "2026-01-18T06:20:55.465686908+00:00",
+          "duration_seconds": 88.04071
+        },
+        {
+          "start": "2026-01-18T15:13:05.956874436+00:00",
+          "end": "2026-01-18T15:15:54.744220044+00:00",
+          "duration_seconds": 168.787345
+        },
+        {
+          "start": "2026-01-18T18:03:59.571913337+00:00",
+          "end": "2026-01-18T18:08:10.101923711+00:00",
+          "duration_seconds": 250.53001
+        }
+      ],
+      "quality_score": 85.0
+    },
+    "Acceleration_Y": {
+      "sensor": "Acceleration_Y",
+      "total_records": 8542,
+      "missing_values": 0,
+      "duplicate_timestamps": 0,
+      "time_span": {
+        "start": "2026-01-18T00:00:04.306242262+00:00",
+        "end": "2026-01-18T23:59:50.791262635+00:00",
+        "duration_hours": 23.996245838888886
+      },
+      "sampling_stats": {
+        "mean_interval_seconds": 10.114329,
+        "median_interval_seconds": 10.029333,
+        "std_interval_seconds": 3.27285
+      },
+      "value_stats": {
+        "mean": 0.18953642067509271,
+        "std": 0.0008225729880274422,
+        "min": 0.1873920112848281,
+        "max": 0.1915400028228759,
+        "median": 0.1895880103111267
+      },
+      "data_gaps": [
+        {
+          "start": "2026-01-18T06:19:27.428299413+00:00",
+          "end": "2026-01-18T06:20:55.465686908+00:00",
+          "duration_seconds": 88.037387
+        },
+        {
+          "start": "2026-01-18T15:13:05.956874436+00:00",
+          "end": "2026-01-18T15:15:54.744220044+00:00",
+          "duration_seconds": 168.787345
+        },
+        {
+          "start": "2026-01-18T18:04:00.173752390+00:00",
+          "end": "2026-01-18T18:08:10.101923711+00:00",
+          "duration_seconds": 249.928171
+        }
+      ],
+      "quality_score": 85.0
+    },
+    "Acceleration_X": {
+      "sensor": "Acceleration_X",
+      "total_records": 8542,
+      "missing_values": 0,
+      "duplicate_timestamps": 0,
+      "time_span": {
+        "start": "2026-01-18T00:00:04.306242262+00:00",
+        "end": "2026-01-18T23:59:50.791262635+00:00",
+        "duration_hours": 23.996245838888886
+      },
+      "sampling_stats": {
+        "mean_interval_seconds": 10.114329,
+        "median_interval_seconds": 10.029492,
+        "std_interval_seconds": 3.277458
+      },
+      "value_stats": {
+        "mean": -0.913129098770965,
+        "std": 0.0005996616824866446,
+        "min": -0.9147560596466064,
+        "max": -0.9110960364341736,
+        "median": -0.9130480289459229
+      },
+      "data_gaps": [
+        {
+          "start": "2026-01-18T06:19:27.428299413+00:00",
+          "end": "2026-01-18T06:20:55.465686908+00:00",
+          "duration_seconds": 88.037387
+        },
+        {
+          "start": "2026-01-18T15:13:05.956874436+00:00",
+          "end": "2026-01-18T15:15:54.744220044+00:00",
+          "duration_seconds": 168.787345
+        },
+        {
+          "start": "2026-01-18T18:03:59.571913337+00:00",
+          "end": "2026-01-18T18:08:10.101923711+00:00",
+          "duration_seconds": 250.53001
+        }
+      ],
+      "quality_score": 85.0
+    },
+    "Temperature": {
+      "sensor": "Temperature",
+      "total_records": 8543,
+      "missing_values": 0,
+      "duplicate_timestamps": 0,
+      "time_span": {
+        "start": "2026-01-18T00:00:04.306242262+00:00",
+        "end": "2026-01-18T23:59:50.789859552+00:00",
+        "duration_hours": 23.99624544916667
+      },
+      "sampling_stats": {
+        "mean_interval_seconds": 10.113144,
+        "median_interval_seconds": 10.029932,
+        "std_interval_seconds": 3.277816
+      },
+      "value_stats": {
+        "mean": 69.44826321097848,
+        "std": 1.9905046349981466,
+        "min": 21.5,
+        "max": 70.45999908447266,
+        "median": 69.6500015258789
+      },
+      "data_gaps": [
+        {
+          "start": "2026-01-18T06:19:27.424976791+00:00",
+          "end": "2026-01-18T06:20:55.465686908+00:00",
+          "duration_seconds": 88.04071
+        },
+        {
+          "start": "2026-01-18T15:13:05.956874436+00:00",
+          "end": "2026-01-18T15:15:54.744220044+00:00",
+          "duration_seconds": 168.787345
+        },
+        {
+          "start": "2026-01-18T18:03:59.571913337+00:00",
+          "end": "2026-01-18T18:08:10.101923711+00:00",
+          "duration_seconds": 250.53001
+        }
+      ],
+      "quality_score": 85.0
+    }
+  },
+  "anomalies": {
+    "Gas_Sensor": {
+      "count": 40,
+      "percentage": 0.4682744088035589
+    },
+    "Pressure": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Acceleration_Y": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Acceleration_X": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Temperature": {
+      "count": 13,
+      "percentage": 0.15217136837176634
+    }
+  },
+  "summary": {
+    "total_sensors": 5,
+    "total_records": 42712,
+    "data_quality_avg": 85.0,
+    "total_anomalies": 53,
+    "sensors_with_anomalies": 2
+  }
+}
